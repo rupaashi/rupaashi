@@ -1,17 +1,23 @@
-#  Hey there, I'm Rupashi 
+# Hi there, I'm Rupashi! 
 
- I'm passionate about **AI, ML, and tech**.  
- Currently exploring **full-stack development**. 
- Always learning, building, and experimenting with new ideas.
+B.Tech Computer Science Engineering Student
 
-###  Tech Stack
-- Languages: Python, C
-- Frameworks: Node.js
-- Tools: Git, VS Code, Canva
+### About Me
+- Interested in software development and problem-solving.
+- Exploring cybersecurity, vulnerability detection and software testing.
+- Enjoy working with algorithms and building practical applications.
 
-###  What I'm Up To
--  Building projects for techathons & uni events  
--  Learning about APIs, AI integrations, and cloud systems  
+### Technical Skills
+- **Languages:** C, Java, JavaScript, Basic Python
+- **Web:** HTML, CSS, JavaScript
+- **Databases:** MySQL, SQL
+- **Tools:** VS Code, Git, GitHub, ERDPlus
+
+### Areas of Interest
+Cybersecurity | Software Engineering | Data Structures & Algorithms
+
+### Connect With Me
+- GitHub: [@rupaashi](https://github.com/rupaashi)
 
 ###  Reach Me At
 [LinkedIn](www.linkedin.com/in/rupashijain25)  
