@@ -16,9 +16,6 @@ B.Tech Computer Science Engineering Student
 ### Areas of Interest
 Cybersecurity | Software Engineering | Data Structures & Algorithms
 
-### Connect With Me
-- GitHub: [@rupaashi](https://github.com/rupaashi)
-
 ###  Reach Me At
 [LinkedIn](www.linkedin.com/in/rupashijain25)  
 
